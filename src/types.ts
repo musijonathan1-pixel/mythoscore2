@@ -161,4 +161,4 @@ export interface SystemSettings {
   theme: 'slate_cosmic' | 'obsidian_dark' | 'parchment_gold';
 }
 
-export type ViewTab = 'projects_library' | 'chat' | 'image_studio' | 'ide_export' | 'ai_hub';
+export type ViewTab = 'projects_library' | 'chat' | 'image_studio' | 'ide_export' | 'ai_hub' | 'pc_desktop';

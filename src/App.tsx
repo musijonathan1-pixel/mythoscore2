@@ -25,6 +25,7 @@ import { ImageStudioTab } from './components/ImageStudioTab';
 import { AIHubTab } from './components/AIHubTab';
 import { IDEExportTab } from './components/IDEExportTab';
 import { ProjectsLibraryTab } from './components/ProjectsLibraryTab';
+import { DesktopPCSuiteTab } from './components/DesktopPCSuiteTab';
 import { SettingsModal } from './components/SettingsModal';
 import { sttService, ttsService } from './services/speech';
 
@@ -285,6 +286,10 @@ export default function App() {
             loreEntries={loreEntries}
             memoryLogs={memoryLogs}
           />
+        )}
+
+        {activeTab === 'pc_desktop' && (
+          <DesktopPCSuiteTab />
         )}
 
       </main>

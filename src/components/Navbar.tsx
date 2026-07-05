@@ -17,7 +17,8 @@ import {
   Zap,
   Flame,
   Scroll,
-  Feather
+  Feather,
+  Monitor
 } from 'lucide-react';
 import { ViewTab, AIModelConfig, SystemSettings } from '../types';
 
@@ -117,6 +118,14 @@ export const Navbar: React.FC<NavbarProps> = ({
               <Code2 className="w-4 h-4 text-[#c9a768]" />
               <span>MCP IDE & Códice</span>
             </button>
+
+            <button
+              onClick={() => setActiveTab('pc_desktop')}
+              className={`grimoire-tab ${activeTab === 'pc_desktop' ? 'active !bg-[#3d1c15] !border-[#f1d49a]' : ''}`}
+            >
+              <Monitor className="w-4 h-4 text-[#f1d49a] candle animate-pulse" />
+              <span>Escritorio PC & Git</span>
+            </button>
           </nav>
 
           {/* Right Status Indicators & Quick Controls */}
@@ -209,6 +218,10 @@ export const Navbar: React.FC<NavbarProps> = ({
         <button onClick={() => setActiveTab('ide_export')} className={`flex flex-col items-center space-y-1 text-[10px] ${activeTab === 'ide_export' ? 'text-[#f1d49a] font-bold' : 'text-[#8f6b47]'}`}>
           <Code2 className="w-4 h-4" />
           <span>Códice</span>
+        </button>
+        <button onClick={() => setActiveTab('pc_desktop')} className={`flex flex-col items-center space-y-1 text-[10px] ${activeTab === 'pc_desktop' ? 'text-[#f1d49a] font-bold' : 'text-[#8f6b47]'}`}>
+          <Monitor className="w-4 h-4 text-[#f1d49a] animate-pulse" />
+          <span>PC & Git</span>
         </button>
       </div>
     </header>
