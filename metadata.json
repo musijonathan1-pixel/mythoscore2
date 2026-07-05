@@ -1,0 +1,6 @@
+{
+  "name": "MythosCore: AI LoreWeaver & Voice Codex",
+  "description": "Virtual MMORPG & Book worldbuilding assistant with voice recognition, text-to-speech, lore codex RAG, coherent image generation, multi-model AI hub, and local IDE MCP export.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,483 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800;900&family=Cinzel+Decorative:wght@700;900&family=JetBrains+Mono:wght@400;500&family=Uncial+Antiqua&display=swap');
+@import "tailwindcss";
+
+/*======================================================
+ MYTHOSCORE MEDIEVAL DARK FANTASY DESIGN SYSTEM
+ 5 Main Materials:
+ 🪵 Roble oscuro envejecido (Aged Oak Wood)
+ 📜 Pergamino antiguo (Ancient Parchment)
+ 🛡 Hierro forjado (Wrought Iron)
+ 🟤 Cuero marrón (Brown Leather)
+ 🕯 Luz cálida de velas (Warm Candlelight)
+======================================================*/
+
+:root {
+  /* BACKGROUNDS */
+  --bg-main: #0d0a08;
+  --bg-dark: #17110d;
+  --bg-panel: #211710;
+  --bg-panel2: #2a1e15;
+
+  /* WOOD (Roble oscuro envejecido) */
+  --wood-dark: #2b1d13;
+  --wood: #3d291c;
+  --wood-light: #59381f;
+  --wood-border: #70502f;
+
+  /* LEATHER (Cuero marrón) */
+  --leather: #4a2c1b;
+  --leather-dark: #2b170f;
+  --leather-border: #765031;
+
+  /* PARCHMENT (Pergamino antiguo) */
+  --paper: #b5966a;
+  --paper-dark: #8f6b47;
+  --paper-light: #e8d2ae;
+  --paper-text: #24170d;
+
+  /* IRON (Hierro forjado) */
+  --iron: #3d3b39;
+  --iron-light: #5d5b58;
+  --iron-dark: #1a1918;
+
+  /* GOLD & CANDLELIGHT (Luz cálida de velas) */
+  --gold: #c9a768;
+  --gold2: #f1d49a;
+  --gold-dark: #8c673b;
+  --candle-glow: rgba(255, 170, 70, 0.35);
+
+  /* ACCENTS */
+  --red: #8d3526;
+  --green: #5e8f5a;
+  --purple: #6946a7;
+  --shadow: rgba(0, 0, 0, 0.75);
+  --radius: 14px;
+}
+
+/* Base Body Styling */
+body {
+  background:
+    radial-gradient(circle at 50% 0%, rgba(130, 75, 30, 0.22), transparent 65%),
+    radial-gradient(circle at 20% 80%, rgba(80, 40, 15, 0.15), transparent 50%),
+    linear-gradient(180deg, #18120d 0%, #0b0908 100%);
+  font-family: "Cinzel", serif;
+  color: #e5d4b3;
+  min-height: 100vh;
+  margin: 0;
+  overflow-x: hidden;
+}
+
+/* Typography Custom Rules */
+h1, h2, h3, .font-decorative {
+  font-family: "Cinzel Decorative", "Cinzel", serif;
+  letter-spacing: 0.5px;
+}
+
+h1 {
+  font-size: 38px;
+  color: #e6c892;
+  text-shadow: 0 2px 4px #000, 0 0 15px rgba(201, 167, 104, 0.3);
+}
+
+h2 {
+  color: #d8af62;
+  text-shadow: 0 2px 3px #000, 0 0 10px rgba(201, 167, 104, 0.2);
+}
+
+code, pre, .font-mono {
+  font-family: "JetBrains Mono", monospace;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+::-webkit-scrollbar-track {
+  background: #17110d;
+  border-left: 1px solid #3d291c;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #75502b, #442718);
+  border-radius: 6px;
+  border: 2px solid #2b1a11;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #8d6438, #5b351a);
+}
+
+/*======================================================
+ CORE MATERIAL PANELS & FRAMES
+======================================================*/
+
+/* Panel (Aged Oak Wood & Iron frame) */
+.panel {
+  background: linear-gradient(180deg, #2c2016 0%, #19120d 100%);
+  border: 2px solid #5a4229;
+  border-radius: var(--radius);
+  box-shadow:
+    0 0 0 1px #000,
+    0 12px 30px rgba(0, 0, 0, 0.65),
+    inset 0 0 0 1px rgba(255, 220, 160, 0.08),
+    inset 0 6px 20px rgba(255, 255, 255, 0.02);
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.panel:hover {
+  border-color: #70502f;
+  box-shadow:
+    0 0 0 1px #000,
+    0 15px 35px rgba(0, 0, 0, 0.75),
+    0 0 20px rgba(201, 167, 104, 0.15),
+    inset 0 0 0 1px rgba(255, 220, 160, 0.12);
+}
+
+/* Leather Panel (Cuero marrón) */
+.leather {
+  background: linear-gradient(180deg, #4b2d1c 0%, #2d170e 100%);
+  border: 2px solid #765031;
+  border-radius: var(--radius);
+  box-shadow:
+    inset 0 0 25px rgba(255, 255, 255, 0.04),
+    0 8px 18px rgba(0, 0, 0, 0.55);
+  position: relative;
+}
+
+/* Parchment (Pergamino antiguo) */
+.parchment {
+  background: linear-gradient(180deg, #c4a67e 0%, #a4825d 100%);
+  color: #24170d;
+  border: 3px solid #7a5734;
+  border-radius: 10px;
+  box-shadow:
+    inset 0 0 50px rgba(255, 255, 255, 0.25),
+    0 15px 30px rgba(0, 0, 0, 0.55),
+    inset 0 0 15px rgba(60, 30, 10, 0.3);
+  font-family: "Cinzel", serif;
+  font-weight: 600;
+  position: relative;
+}
+
+.parchment h1, .parchment h2, .parchment h3, .parchment h4 {
+  color: #1a0f07;
+  text-shadow: none;
+  font-weight: 800;
+}
+
+/* Wrought Iron Frame */
+.iron-frame {
+  background: linear-gradient(180deg, #252321 0%, #151413 100%);
+  border: 2px solid #4a4744;
+  border-radius: var(--radius);
+  box-shadow: inset 0 0 15px rgba(0,0,0,0.8), 0 8px 20px rgba(0,0,0,0.6);
+}
+
+/* Navbar (Bookshelf of Grimoires aesthetic) */
+.navbar {
+  background: linear-gradient(180deg, #3b291d 0%, #20150d 100%);
+  border-bottom: 2px solid #70502f;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.75), 0 0 25px rgba(201, 167, 104, 0.15);
+  position: relative;
+}
+
+/*======================================================
+ BUTTONS & INTERACTIVE ELEMENTS
+======================================================*/
+
+/* Medieval Wood Button */
+.button, .btn-medieval {
+  background: linear-gradient(180deg, #6d4a29 0%, #402717 100%);
+  border: 2px solid #9f7545;
+  color: #f6e2b9;
+  font-weight: 700;
+  font-family: "Cinzel", serif;
+  text-shadow: 0 2px 2px black;
+  box-shadow:
+    0 4px 8px rgba(0, 0, 0, 0.55),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.1);
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  cursor: pointer;
+  border-radius: 10px;
+  padding: 10px 18px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-decoration: none;
+}
+
+.button:hover, .btn-medieval:hover {
+  background: linear-gradient(180deg, #8d6438 0%, #5b351a 100%);
+  transform: translateY(-2px);
+  border-color: #c9a768;
+  color: #ffffff;
+  box-shadow:
+    0 10px 20px rgba(0, 0, 0, 0.6),
+    0 0 20px rgba(214, 178, 108, 0.45),
+    inset 0 0 10px rgba(255, 220, 150, 0.2);
+}
+
+.button:active, .btn-medieval:active {
+  transform: translateY(0px);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.8), inset 0 2px 6px rgba(0,0,0,0.5);
+}
+
+/* Primary Gold/Torch Lit Button */
+.btn-gold {
+  background: linear-gradient(180deg, #966c28 0%, #5e3f10 100%);
+  border: 2px solid #f1d49a;
+  color: #fff8e7;
+  font-weight: 700;
+  text-shadow: 0 2px 4px #000;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.6), 0 0 15px rgba(241, 212, 154, 0.25);
+  transition: all 0.25s;
+  border-radius: 10px;
+  padding: 10px 18px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.btn-gold:hover {
+  background: linear-gradient(180deg, #b88734 0%, #7d5519 100%);
+  border-color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.7), 0 0 25px rgba(255, 200, 80, 0.6);
+}
+
+/* Danger / Wrought Iron & Crimson Button */
+.btn-crimson {
+  background: linear-gradient(180deg, #7a281c 0%, #47140c 100%);
+  border: 2px solid #ad4736;
+  color: #fce8e6;
+  font-weight: 700;
+  text-shadow: 0 2px 2px black;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.6), inset 0 0 8px rgba(255,255,255,0.08);
+  transition: all 0.25s;
+  border-radius: 10px;
+  padding: 10px 18px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.btn-crimson:hover {
+  background: linear-gradient(180deg, #993324 0%, #5c1b10 100%);
+  border-color: #e66b57;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.7), 0 0 20px rgba(230, 80, 60, 0.4);
+}
+
+/*======================================================
+ CARDS, LORE CODEX & TAGS
+======================================================*/
+
+/* Lore Codex Card */
+.lore-card {
+  background: linear-gradient(180deg, #24180f 0%, #17110c 100%);
+  border: 2px solid #5e452d;
+  border-left: 6px solid #b98b4d;
+  padding: 18px;
+  transition: all 0.25s ease;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5);
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+.lore-card:hover {
+  transform: translateX(6px);
+  border-left: 6px solid #f0cb8a;
+  border-color: #8c673b;
+  box-shadow:
+    0 10px 25px rgba(0, 0, 0, 0.65),
+    0 0 25px rgba(201, 167, 104, 0.25);
+}
+
+/* Tags */
+.tag {
+  background: #3b2719;
+  border: 1px solid #8c673b;
+  padding: 4px 12px;
+  border-radius: 30px;
+  color: #d8bb84;
+  font-size: 11px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  text-shadow: 0 1px 1px black;
+  box-shadow: inset 0 1px 3px rgba(0,0,0,0.4);
+}
+
+.tag:hover {
+  border-color: #f1d49a;
+  color: #fff8e7;
+  box-shadow: 0 0 10px rgba(201, 167, 104, 0.3);
+}
+
+/* Icons */
+.icon, .icon-gold {
+  color: #d8af62;
+  filter: drop-shadow(0 0 4px rgba(255, 210, 120, 0.45));
+}
+
+/* Candle Glow Effects */
+.candle {
+  box-shadow:
+    0 0 15px rgba(255, 190, 120, 0.35),
+    0 0 30px rgba(255, 170, 70, 0.25),
+    0 0 60px rgba(255, 120, 20, 0.15);
+}
+
+.candle-pulse {
+  animation: candlePulse 3s infinite alternate ease-in-out;
+}
+
+@keyframes candlePulse {
+  0% {
+    box-shadow: 0 0 12px rgba(255, 190, 120, 0.3), 0 0 25px rgba(255, 150, 50, 0.2);
+  }
+  100% {
+    box-shadow: 0 0 22px rgba(255, 210, 140, 0.5), 0 0 45px rgba(255, 170, 70, 0.35), 0 0 70px rgba(255, 100, 20, 0.2);
+  }
+}
+
+/* Dividers */
+.divider {
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #a67b46, transparent);
+  margin: 18px 0;
+  border: none;
+}
+
+.divider-iron {
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #5d5b58, transparent);
+  margin: 18px 0;
+}
+
+/*======================================================
+ FORMS & INPUTS
+======================================================*/
+
+input, textarea, select {
+  background: #18120d;
+  border: 2px solid #5e452d;
+  color: #ecd8b1;
+  padding: 12px 16px;
+  border-radius: 10px;
+  font-family: "Cinzel", serif;
+  transition: all 0.2s ease;
+}
+
+input::placeholder, textarea::placeholder {
+  color: #7a6248;
+  font-style: italic;
+}
+
+input:focus, textarea:focus, select:focus {
+  outline: none;
+  border-color: #d2ab67;
+  background: #1f1711;
+  box-shadow: 0 0 15px rgba(210, 171, 103, 0.4), inset 0 0 10px rgba(0,0,0,0.5);
+}
+
+/* Option styling in select */
+select option {
+  background: #18120d;
+  color: #ecd8b1;
+}
+
+/*======================================================
+ GRIMOIRE SPECIFIC ACCENTS
+======================================================*/
+
+/* Ornamental Corner Rivets */
+.corner-rivet {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  background: radial-gradient(circle, #a67b46 0%, #3d291c 100%);
+  border: 1px solid #1a110b;
+  border-radius: 50%;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.8);
+}
+
+/* Bookshelf Tab Item */
+.grimoire-tab {
+  background: linear-gradient(180deg, #2b1d13 0%, #1a110b 100%);
+  border: 1px solid #5a4229;
+  color: #baa27d;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 13px;
+  transition: all 0.25s;
+  position: relative;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.grimoire-tab:hover {
+  background: linear-gradient(180deg, #3d291c 0%, #25170f 100%);
+  color: #f1d49a;
+  border-color: #8c673b;
+  box-shadow: 0 0 12px rgba(201, 167, 104, 0.25);
+}
+
+.grimoire-tab.active {
+  background: linear-gradient(180deg, #59381f 0%, #352112 100%);
+  color: #ffffff;
+  border: 2px solid #c9a768;
+  font-weight: 700;
+  box-shadow:
+    0 4px 12px rgba(0,0,0,0.6),
+    0 0 20px rgba(201, 167, 104, 0.35),
+    inset 0 0 10px rgba(255, 220, 150, 0.15);
+}
+
+/* Status Gem Indicator */
+.gem-indicator {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+  border: 1px solid #000;
+  box-shadow: 0 0 6px currentColor;
+}
+
+.gem-green {
+  background: radial-gradient(circle at 30% 30%, #7cfc00, #228b22);
+  color: #7cfc00;
+}
+
+.gem-gold {
+  background: radial-gradient(circle at 30% 30%, #fff8dc, #daa520);
+  color: #ffd700;
+}
+
+.gem-red {
+  background: radial-gradient(circle at 30% 30%, #ff6347, #8b0000);
+  color: #ff4500;
+}
+
+/* Animation utilities */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.35s ease-out forwards;
+}
+
